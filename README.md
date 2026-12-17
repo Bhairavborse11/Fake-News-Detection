@@ -1,54 +1,120 @@
-# Fake News Detection System
+# 🛡️ TruthLens AI – Fake News Detection System
 
-## Project Overview
-A Machine Learning and Natural Language Processing (NLP) based web application that predicts whether a given news article is Fake or True.
+## 📌 Project Overview
 
-## Technologies Used
+TruthLens AI is a Machine Learning and Natural Language Processing (NLP) based application designed to analyze news articles and predict whether the news is **Fake or Real**.
+
+The application provides an easy-to-use interface built with Streamlit, allowing users to enter a news headline and article content and receive an AI-based prediction.
+
+## 🎯 Project Objectives
+
+- Detect potentially fake news using Machine Learning.
+- Analyze news text using NLP techniques.
+- Provide instant predictions.
+- Display model confidence scores.
+- Maintain a history of previous predictions.
+
+## ✨ Features
+
+- User-friendly Streamlit interface.
+- Fake and Real news classification.
+- News headline and content input.
+- Model confidence score.
+- Prediction history.
+- Model performance dashboard.
+
+## 🛠️ Technologies Used
+
 - Python
 - Machine Learning
 - Natural Language Processing (NLP)
-- Pandas
-- Scikit-learn
 - TF-IDF Vectorization
 - Logistic Regression
+- Pandas
+- Scikit-learn
 - Streamlit
+- Joblib
 
-## Dataset
-- Fake.csv
-- True.csv
-- Total Records: 39,105
-- Test Samples: 7,821
+## ⚙️ Machine Learning Approach
 
-## Model Performance
-- Model: Logistic Regression
-- Feature Extraction: TF-IDF
-- Test Accuracy: 99.02%
+The project uses:
 
-## Features
-- News article input
-- Fake or True prediction
-- Input validation
-- Model performance information
+1. **Text Preprocessing:** Preparing news text for analysis.
+2. **TF-IDF Vectorization:** Converting text into numerical features.
+3. **Logistic Regression:** Classifying news as Fake or Real.
+4. **Model Evaluation:** Evaluating performance using test data.
 
-## Project Structure
-- app.py
-- train_model.py
-- requirements.txt
-- data/
-- model/
-- README.md
+## 📂 Project Structure
 
-## How to Run
+```text
+Fake-News-Detection/
+│
+├── app.py
+├── train_model.py
+├── requirements.txt
+├── README.md
+│
+├── data/
+│   ├── Fake.csv
+│   └── True.csv
+│
+└── model/
+    ├── fake_news_model.pkl
+    └── metrics.json
+```
 
-1. Install dependencies:
+## 🚀 How to Run the Project
 
-   pip install -r requirements.txt
+### Step 1: Clone the Repository
 
-2. Run the application:
+```bash
+git clone https://github.com/Bhairavborse11/Fake-News-Detection.git
+```
 
-   python -m streamlit run app.py
+### Step 2: Open the Project Folder
 
-3. Open the local URL shown in the terminal.
+```bash
+cd Fake-News-Detection
+```
 
-## Disclaimer
-This project provides predictions based on a trained machine learning model. Its output should not be treated as independent verification of news.
+### Step 3: Install Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 4: Run the Streamlit Application
+
+```bash
+streamlit run app.py
+```
+
+### Step 5: Open in Browser
+
+The application will open at:
+
+```text
+http://localhost:8501
+```
+
+## 📊 Model Performance
+
+The application displays the model's test accuracy, dataset size and test sample count using the `metrics.json` file.
+
+## ⚠️ Disclaimer
+
+TruthLens AI provides Machine Learning-based predictions. It does not independently verify news or guarantee factual accuracy. Always cross-check information with reliable news sources.
+
+## 👨‍💻 Developer
+
+**Bhairav Borse**
+
+BCA Student | Aspiring Data Science Professional
+
+GitHub: https://github.com/Bhairavborse11
+
+LinkedIn: https://www.linkedin.com/in/bhairav-borse-786a9038b
+
+---
+
+⭐ If you find this project useful, consider giving it a star on GitHub.
